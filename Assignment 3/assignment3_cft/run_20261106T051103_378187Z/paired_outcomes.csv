@@ -1,0 +1,4 @@
+comparison,both_correct,fixed,broken,both_wrong
+direct,3,4,30,63
+cot,25,7,22,46
+cft_transfer,5,1,42,52
